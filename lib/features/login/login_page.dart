@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
+import '../../core/routers/routers_name.dart';
 import '../../shared/styles/app_colors.dart';
 import '../../shared/styles/app_size.dart';
 import '../../shared/widget/c_button.dart';
@@ -206,7 +208,7 @@ class _LoginPageState extends State<LoginPage> {
                   ),
                   GestureDetector(
                     onTap: () {
-                      // TODO: Navigate to sign up
+                      context.go(RouteNames.register);
                     },
                     child: const Text(
                       'Signup',

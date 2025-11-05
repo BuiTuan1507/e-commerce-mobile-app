@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 
 import 'core/routers/app_routers.dart';
 import 'features/login/login_view_model.dart';
+import 'features/sign_up/sign_up_provider.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -19,6 +20,7 @@ void main() async {
     MultiProvider(
       providers: [
         ChangeNotifierProvider(create: (_) => LoginProvider()),
+        ChangeNotifierProvider(create: (_) => SignupProvider()),
       ],
       child: const MyApp(),
     ),

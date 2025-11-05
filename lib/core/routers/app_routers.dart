@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../features/login/login_page.dart';
 import '../../features/on_board/on_boarding_view.dart';
+import '../../features/sign_up/sign_up_page.dart';
 
 class AppRouter {
   static final GoRouter router = GoRouter(
@@ -21,6 +22,12 @@ class AppRouter {
         path: RouteNames.login,
         name: RouteNames.login,
         builder: (context, state) => const LoginPage(),
+      ),
+
+      GoRoute(
+        path: RouteNames.register,
+        name: RouteNames.register,
+        builder: (context, state) => const SignupPage(),
       ),
     ],
 
